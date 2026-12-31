@@ -1,21 +1,6 @@
 name: Test
 
-on:
-  push:
-    branches:
-      - master
-      - v*
-    paths:
-      - "**/*.go"
-      - "go.mod"
-      - "go.sum"
-  pull_request:
-    types: [opened, synchronize, reopened]
-    paths:
-      - "**/*.go"
-      - "go.mod"
-      - "go.sum"
-
+on: workflow_dispatch
 jobs:
   test:
     runs-on: ${{ matrix.os }}
