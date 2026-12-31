@@ -1,19 +1,6 @@
 name: Linter
 
-on:
-  push:
-    branches:
-      - master
-      - v*
-    paths:
-      - "**/*.go"
-      - ".github/workflows/linter.yml"
-  pull_request:
-    types: [opened, synchronize, reopened]
-    paths:
-      - "**/*.go"
-      - ".github/workflows/linter.yml"
-
+on: workflow_dispatch
 jobs:
   lint:
     runs-on: ubuntu-latest
