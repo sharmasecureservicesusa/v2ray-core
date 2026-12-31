@@ -1,17 +1,6 @@
 name: Build debian packages
 
-on:
-  push:
-    branches:
-      - master
-      - v*
-  pull_request:
-    types: [opened, synchronize, reopened]
-    paths:
-      - ".github/workflows/deb.yml"
-  release:
-    types: [prereleased]
-
+on: workflow_dispatch
 jobs:
   package:
     if: github.repository == 'v2fly/v2ray-core'
