@@ -1,9 +1,6 @@
 name: Sign
 
-on:
-  release:
-    types: [released]
-
+on: workflow_dispatch
 jobs:
   sign:
     runs-on: ubuntu-latest
